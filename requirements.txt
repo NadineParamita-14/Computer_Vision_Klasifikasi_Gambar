@@ -1,0 +1,9 @@
+tensorflow==2.19.0
+tensorflowjs==4.22.0
+numpy==2.0.2
+matplotlib==3.10.0
+Pillow==11.3.0
+scikit-learn==1.6.1
+split-folders==0.6.1
+seaborn==0.13.2
+keras==3.13.2
